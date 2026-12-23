@@ -1,0 +1,6 @@
+customer_id,customer_name,email,signup_date,credit_limit
+1001,Asha Kumar,asha@example.com,2026-01-05,50000
+1002,Ravi Menon,,2026-01-06,75000
+1003,Meena Iyer,meena@example.com,06-01-2026,60000
+1001,Asha Kumar,asha@example.com,2026-01-05,50000
+1004,Arun Raj,arun@example.com,2026-01-07,not-a-number
